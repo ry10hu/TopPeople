@@ -10,4 +10,4 @@ Incognito cookies of youtube (so youtube doesn't flag as a bot)
 main program
 
 # x.txt
-Keeps the number of the last downloaded picture
+Keeps the number of the last downloaded picture (eg the 1049th picture taken, not the person's number)
